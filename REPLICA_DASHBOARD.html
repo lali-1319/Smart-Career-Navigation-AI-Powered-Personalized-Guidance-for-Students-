@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Guidance Dashboard</title>
+    <style>
+        
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #f69292, #556270);
+    text-align: center;
+    padding: 1px;
+    margin: 0;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.navbar {
+    background: #644747;
+    padding: 0px 0px;
+    display:flex;
+    text-align: center;
+    justify-content: center;
+    align-items:end;
+    display: flex;
+    color: white;
+    width: 100%;
+    max-width: 1500px;
+    border-radius: 0px;
+    box-shadow: 6px 6px 0px #ffcc00;
+
+}
+.navbar h1 {
+    font-style: normal;
+    font-size: 3em;
+    flex: 1;
+    text-align:center;
+    margin: 0px;
+}
+@keyframes slideDown {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.btn {
+    background: #ffcc00;
+    color: black;
+    margin-top: 15px;
+    margin-left: 1200px;
+    padding: 10px 10px;
+    border-radius: 8px;
+    border: 2px solid black;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-size: 15px;
+    font-weight: 500;
+    box-shadow: 6px 6px 0px black;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 8px 8px 0px black;
+}
+.dashboard-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch; /* Ensures cards have the same height */
+    flex-wrap: nowrap; /* Keeps items in one row */
+    gap: 60px;
+    width: 90%;
+    max-width: 1000px;
+    padding: 20px;
+    height: auto; /* Adjust dynamically */
+    overflow: hidden; /* Prevents scrolling */
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.card {
+    background: white;
+    color: black;
+    border-radius: 12px;
+    padding: 20px;
+    width: 48%; /* Ensures both cards are equal width */
+    min-height: 300px; /* Set a uniform height */
+    text-align: justify;
+    transition: all 0.3s ease-in-out;
+    border: 3px solid black;
+    box-shadow: 6px 6px 0px black;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-content: center;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 10px 10px 0px black;
+}
+
+.card h2 {
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 15px;
+    opacity: 0.9;
+    margin-bottom: 20px;
+}
+
+.card a {
+    display: inline-block;
+    text-decoration: none;
+    color: black;
+    padding: 12px 20px;
+    background: #ffcc00;
+    border: 2px solid black;
+    border-radius: 15px;
+    transition: all 0.3s;
+    font-weight: 700;
+    box-shadow: 4px 4px 0px black;
+}
+
+.card a:hover {
+    transform: translateY(-3px);
+    box-shadow: 6px 6px 0px black;
+}
+    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="navbar">
+        <h1>Career Guidance System</h1>
+    </div>
+    <button class="btn logout">Logout</button>
+    <div class="dashboard-container">
+        <div class="card">
+            <h2>📄 Upload Resume</h2>
+            <p>Uploading your resume helps us analyze your skills, education, and experience to provide personalized career recommendations. This step ensures you get the best-suited job opportunities and internships.</p>
+            <p><b>📌 Instructions:</b></p>
+            <ul>
+                <li>✅ Upload your resume in PDF or DOCX format.</li>
+                <li>✅ The file should not exceed 10 MB.</li>
+                <li>✅ Ensure your resume includes your skills, education, and experience for better suggestions.</li>
+            </ul>
+            <input type="file" accept=".pdf,.docx">
+            <br>
+            <a href="#" class="button">Submit</a>
+        </div>
+       
+        <div class="card">
+            <h2>📋 Fill Google Form</h2>
+            <p>💡 Why Fill This Form?</p>
+            <p>The Google Form collects detailed career-related information such as your interests, skills, and aspirations.</p>
+            <p><b>📌 What You Need to Do:</b></p>
+            <ul>
+                <li>✅ Click the "Go to Form" button.</li>
+                <li>✅ Fill out the form with accurate details about your career preferences.</li>
+                <li>✅ Submit it to receive personalized career guidance.</li>
+            </ul>
+            <a href="Form_details.html" class="button">Go to Form</a>
+        </div>
+    </div>
+</body>
+</html>

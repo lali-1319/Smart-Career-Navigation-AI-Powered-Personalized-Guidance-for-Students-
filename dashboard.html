@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Guidance System</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            align-content: center;
+            background: linear-gradient(to bottom, #1a1835, #2c2a5a);
+            min-height: 100vh;
+            margin: 0;
+            padding: 0;
+        }
+            
+        .container {
+            padding-bottom: 60px; /* Adds spacing at the bottom for a cleaner look */
+        }
+
+        .navbar {
+            background-color: #3a5a7c;
+            padding: 30px;
+            display: flex;
+            text-align: center;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+        
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            padding: 8px 16px;
+            border-radius: 6px;
+            background-color: #8bb0d8;
+        }
+        
+        .navbar h1 {
+            font-size: 45px;
+            font-weight: bold;
+            margin: 0;
+        }
+        
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            margin-top: 60px;
+            flex-wrap: wrap;
+            padding: 0 20px;
+        }
+        
+        .option-box {
+            background: white;
+            border-radius: 40px;
+            box-shadow: 0 16px 16px rgba(0, 0, 0, 0.2);
+            padding: 40px;
+            text-align: justify;
+            width: 100%;
+            max-width: 500px;
+        }
+        
+        .option-box h2 {
+            color: #051629;
+        }
+        
+        .button {
+            display: inline-block;
+            padding: 10px 15px;
+            text-decoration: none;
+            background-color: #007BFF;
+            color: white;
+            border-radius: 10px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+        
+        .user-greeting {
+            margin-right: 20px;
+            font-weight: bold;
+        }
+        
+        @media (max-width: 1100px) {
+            .container {
+                flex-direction: column;
+                align-items: center;
+                gap: 30px;
+            }
+            
+            .option-box {
+                max-width: 100%;
+            }
+        }
+        
+        #debug-info {
+            position: fixed;
+            bottom: 10px;
+            left: 10px;
+            background: rgba(255,255,255,0.8);
+            padding: 10px;
+            border-radius: 5px;
+            max-width: 300px;
+            max-height: 200px;
+            overflow: auto;
+            font-size: 12px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <h1>Career Guidance System</h1>
+        <div style="display: flex; align-items: center;">
+            <span id="user-greeting" class="user-greeting"></span>
+            <a href="#" id="logout-btn">Logout</a>
+        </div>
+    </div>
+    
+    <div class="container">
+        <div class="option-box">
+            <h2>📄 Upload Resume</h2>
+            <p>Uploading your resume helps us analyze your skills, education, and experience to provide personalized career recommendations. This step ensures you get the best-suited job opportunities and internships.</p>
+            <p><b>📌 Instructions:</b></p>
+            <ul>
+                <li>✅ Upload your resume in PDF or DOCX format.</li>
+                <li>✅ The file should not exceed 10 MB.</li>
+                <li>✅ Ensure your resume includes your skills, education, and experience for better suggestions.</li>
+            </ul>
+            <input type="file" accept=".pdf,.docx">
+            <br>
+            <a href="#" class="button">Submit</a>
+        </div>
+        
+        <div class="option-box">
+            <h2>📋 Fill Google Form</h2>
+            <p><b>💡 Why Fill This Form?</b></p>
+            <p>The Google Form collects detailed career-related information such as your interests, skills, and aspirations.</p>
+            <p><b>📌 What You Need to Do:</b></p>
+            <ul>
+                <li>✅ Click the "Go to Form" button.</li>
+                <li>✅ Fill out the form with accurate details about your career preferences.</li>
+                <li>✅ Submit it to receive personalized career guidance.</li>
+            </ul>
+            <a href="#" class="button">Go to Form</a>
+        </div>
+    </div>
+    
+    <div id="debug-info"></div>
+
+    <script>
+        // For debugging
+        function debug(message) {
+            const debugElement = document.getElementById('debug-info');
+            debugElement.style.display = 'block';
+            debugElement.innerHTML += message + '<br>';
+        }
+        
+        // Check if user is authenticated
+        function checkAuthentication() {
+            const isAuthenticated = sessionStorage.getItem('isAuthenticated') === 'true';
+            debug("Authentication check: " + isAuthenticated);
+            
+            if (!isAuthenticated) {
+                // Redirect to login page if not authenticated
+                window.location.href = 'login.html';
+                return false;
+            }
+            return true;
+        }
+        
+        // Run authentication check when page loads
+        window.addEventListener('DOMContentLoaded', function() {
+            if (!checkAuthentication()) return;
+            
+            // Display user greeting
+            try {
+                const currentUser = JSON.parse(sessionStorage.getItem('currentUser'));
+                debug("Current user: " + JSON.stringify(currentUser));
+                
+                if (currentUser) {
+                    document.getElementById('user-greeting').textContent = `Hello, ${currentUser.username}!`;
+                }
+            } catch (error) {
+                debug("Error getting user: " + error.message);
+            }
+        });
+        
+        // Logout functionality
+        document.getElementById('logout-btn').addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            debug("Logging out...");
+            
+            // Clear authentication data
+            sessionStorage.removeItem('isAuthenticated');
+            sessionStorage.removeItem('currentUser');
+            sessionStorage.clear();
+            
+            debug("Session cleared, redirecting to login page");
+            
+            // Redirect to login page
+            window.location.href = 'login.html';
+        });
+    </script>
+</body>
+</html>
+

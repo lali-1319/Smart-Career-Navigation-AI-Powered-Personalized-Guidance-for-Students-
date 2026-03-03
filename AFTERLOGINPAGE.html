@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Career Guidance System</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            align-content: center;
+            background: linear-gradient(to bottom, #1a1835, #2c2a5a);
+            height:fit-content;
+            margin: 0;
+            padding: 0;;
+             /* Ensures content fills the screen height */
+            }
+            
+            .container {
+                padding-bottom: 60px; /* Adds spacing at the bottom for a cleaner look */
+            }
+
+        .navbar {
+            background-color: #3a5a7c;
+            padding: 30px;
+            display:flex;
+            text-align: center;
+
+            justify-content: center;
+            align-items:center;
+            color: white;
+        }
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            text-size-adjust: 200px;
+            padding: 8px 8px;
+            border-radius: 6px;
+            background-color: #8bb0d8;
+        }
+        .navbar h1 {
+            font-size: 45px; /* Increase text size */
+            font-weight: bold; /* Make it bold */
+            margin: 0;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            margin-top: 60px;
+        }
+        .option-box {
+            background: white;
+            border-radius: 40px;
+            box-shadow: 0 16px 16px rgba(0, 0, 0, 0.2);
+            padding: 40px;
+            text-align:justify;
+            width: 500px;
+        }
+        .option-box h2 {
+            color: #051629;
+        }
+        .button {
+            display: inline-block;
+            padding: 10px 15px;
+            text-decoration: none;
+            background-color: #007BFF;
+            color: white;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <h1>Career Guidance System</h1>
+
+    </div>
+    <div class="container">
+        <div class="option-box">
+            <h2>📄 Upload Resume</h2>
+            <p>Uploading your resume helps us analyze your skills, education, and experience to provide personalized career recommendations. This step ensures you get the best-suited job opportunities and internships.</p>
+            <p><b>📌 Instructions:</b></p>
+            <ul>
+                <li>✅ Upload your resume in PDF or DOCX format.</li>
+                <li>✅ The file should not exceed 10 MB.</li>
+                <li>✅ Ensure your resume includes your skills, education, and experience for better suggestions.</li>
+            </ul>
+            <input type="file" accept=".pdf,.docx">
+            <br>
+            <a href="#" class="button"> Submit</a>
+        </div>
+        <div class="option-box">
+            
+            <h2>📋 Fill Google Form</h2>
+            <p><b>💡 Why Fill This Form?</b></p>
+            <p>The Google Form collects detailed career-related information such as your interests, skills, and aspirations.</p>
+            <p><b>📌 What You Need to Do:</b></p>
+            <ul>
+                <li>✅ Click the "Go to Form" button.</li>
+                <li>✅ Fill out the form with accurate details about your career preferences.</li>
+                <li>✅ Submit it to receive personalized career guidance.</li>
+            </ul>
+<a href="Form_details.html" class="button">Go to Form</a>
+
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Guidance Dashboard</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to right, #f69292, #556270);
+            text-align: center;
+            margin: 0;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        .navbar {
+            background: #644747;
+            padding: 20px;
+            text-align: center;
+            color: white;
+            width: 100%;
+            box-shadow: 6px 6px 0px #ffcc00;
+        }
+        .navbar h1 {
+            font-size: 2em;
+            margin: 0;
+        }
+        .dashboard {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 30px;
+        }
+        .card {
+            width: 480px;
+            padding: 50px;
+            background: white;
+            border-radius: 38px;
+            box-shadow: 6px 6px 0px black;
+            text-align: center;
+            transition: transform 0.5s ease, box-shadow 0.5s ease;
+        }
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 10px 10px 0px black;
+        }
+        .card a {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            padding: 20px;
+        }
+        .card i {
+            font-size: 40px;
+            color: #ffcc00;
+            margin-bottom: 15px;
+        }
+        .card h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+            color: black;
+        }
+        .card p {
+            color: black;
+            font-size: 18px;
+            font-style:calc();
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <h1>Career Guidance Dashboard</h1>
+    </div>
+    <div class="dashboard">
+        <a href="REPLICA_DASHBOARD.html" class="card">
+            <i class="fas fa-book"></i>
+            <h3>Explore Courses</h3>
+            <p>📚  Enhance your skills with top courses tailored for your career growth..</p>
+        </a>
+        <a href="REPLICA_DASHBOARD.html" class="card">
+            <i class="fas fa-briefcase"></i>
+            <h3>Job Recommendations</h3>
+            <p>🎓  Gain hands-on experience and build your professional network.</p>
+        </a>
+        <a href="REPLICA_DASHBOARD.html" class="card">
+            <i class="fas fa-user-graduate"></i>
+            <h3>Internships</h3>
+            <p> 💼  Discover job opportunities that match your skills and aspirations.</p>
+        </a>
+    </div>
+    <script>
+        gsap.to(".card", { opacity: 1, y: 0, duration: 0.8, stagger: 0.3, ease: "power3.out" });
+    </script>
+</body>
+</html>

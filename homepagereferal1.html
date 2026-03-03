@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Guidance System</title>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* Container */
+        .container {
+            display:flex;
+            
+            height:500px;
+            margin: 20px auto;
+            background-color: #F4F4F4;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Header */
+        .header {
+            background-color: #D3D3D3;
+            padding: 20px;
+            font-size: 58px;
+            font-weight: bold;
+            text-align: center;
+            position: relative;
+        }
+
+        /* Navigation */
+        .nav {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+        }
+
+        .nav a {
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+            margin-left: 20px;
+            font-size: 16px;
+        }
+
+        /* Main Content */
+        .content {
+            padding: 20px;
+            width:60%;
+        }
+
+        .content h2 {
+            font-size: 38px;
+            font-weight: bold;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+            text-align:left;
+        }
+
+        .content p {
+            font-size: 24px;
+            color: #333;
+            margin: 20px 0 100px;
+            line-height: 1.6;
+            text-align:left;
+        }
+
+        /* Button */
+        .button {
+            display: block;
+            background-color: #5A4A4A;
+            color: white;
+            padding: 12px 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* Lightbulb Diagram */
+        
+       .bulb img {
+        height:400px;
+        width:500px;
+        padding:20px;
+
+       }
+       
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        Career Guidance System
+        <div class="nav">
+            <a href="login.html">login</a>
+            <a href="signup.html">Sign Up</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="option-box">
+            <h2>Upload Resume</h2>
+            <p>Upload your resume in PDF/document format (Max 10 MB).</p>
+            <input type="file" accept=".pdf",".doc">
+            <br>
+            <a href="#" class="button">Submit</a>
+        </div>
+        <div class="option-box">
+            <h2>Fill Google Form</h2>
+            <p>Fill out a detailed form to provide career details.</p>
+            <a href="Form_details.html" class="button">Go to Form</a>
+        </div>
+    </div>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Career Guidance System</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            align-content: center;
+            margin: 0;
+            padding: 0;
+            background-color: #aca5a5;
+            background-image: url("images.jpg");
+        }
+        .navbar {
+            background-color: #3a5a7c;
+            padding: 25px;
+            display:flex;
+            justify-content: space-between;
+            align-items:flex-end;
+            color: white;
+        }
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 8px;
+            border-radius: 6px;
+            background-color: #8bb0d8;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            margin-top: 60px;
+        }
+        .option-box {
+            background: white;
+            border-radius: 40px;
+            box-shadow: 0 16px 16px rgba(0, 0, 0, 0.2);
+            padding: 40px;
+            text-align: center;
+            width: 400px;
+        }
+        .option-box h2 {
+            color: #808f9f;
+        }
+        .button {
+            display: inline-block;
+            padding: 10px 15px;
+            text-decoration: none;
+            background-color: #007BFF;
+            color: white;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <h1>Career Guidance System</h1>
+        <div>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Signup</a>
+        </div>
+    </div>
+    <div class="container">
+        <div class="option-box">
+            <h2>Upload Resume</h2>
+            <p>Upload your resume in PDF/document format (Max 10 MB).</p>
+            <input type="file" accept=".pdf",".doc">
+            <br>
+            <a href="#" class="button">Submit</a>
+        </div>
+        <div class="option-box">
+            <h2>Fill Google Form</h2>
+            <p>Fill out a detailed form to provide career details.</p>
+            <a href="Form_details.html" class="button">Go to Form</a>
+        </div>
+    </div>
+
+</body>
+</html>
